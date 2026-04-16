@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fitur AI - AI Profiling System</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="stars" id="stars1"></div>
+    <div class="stars" id="stars2"></div>
+    <div class="stars" id="stars3"></div>
+
+    <div class="scan-line"></div>
+
+    <nav class="nav">
+        <a href="index.html" class="nav-brand">
+            <span class="nav-icon">&#9670;</span> AI System
+        </a>
+        <div class="nav-links">
+            <a href="index.html" class="nav-link">Profiling</a>
+            <a href="profile.html" class="nav-link">Profil</a>
+            <a href="ai-features.html" class="nav-link active">Fitur AI</a>
+        </div>
+    </nav>
+
+    <div class="page-container">
+
+        <!-- HEADER FITUR -->
+        <div class="features-header reveal">
+            <h2>Fitur AI Populer</h2>
+            <p>Jelajahi berbagai tools kecerdasan buatan yang sering digunakan sehari-hari. Klik kartu untuk langsung mengunjungi websitenya.</p>
+
+            <!-- FILTER KATEGORI -->
+            <div class="filter-bar">
+                <button class="filter-btn active" data-filter="all">Semua</button>
+                <button class="filter-btn" data-filter="chat">Chat</button>
+                <button class="filter-btn" data-filter="design">Design</button>
+                <button class="filter-btn" data-filter="coding">Coding</button>
+                <button class="filter-btn" data-filter="voice">Voice</button>
+                <button class="filter-btn" data-filter="productivity">Produktivitas</button>
+            </div>
+        </div>
+
+        <!-- GRID KARTU FITUR (diisi JavaScript) -->
+        <div class="features-grid" id="featuresGrid"></div>
+
+    </div>
+
+    <div class="toast-container" id="toastContainer"></div>
+
+    <footer class="footer">
+      <p>&copy; <span id="year"></span> AI Profilling System</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

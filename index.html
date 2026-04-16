@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Profiling System</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- BACKGROUND BINTANG (hiasan visual) -->
+    <div class="stars" id="stars1"></div>
+    <div class="stars" id="stars2"></div>
+    <div class="stars" id="stars3"></div>
+
+    <!-- GARIS SCAN (animasi AI) -->
+    <div class="scan-line"></div>
+
+    <!-- NAVBAR / MENU -->
+    <nav class="nav">
+        <a href="index.html" class="nav-brand">
+            <span class="nav-icon">&#9670;</span> AI System
+        </a>
+        <!-- MENU LINK -->
+        <div class="nav-links">
+            <a href="index.html" class="nav-link active">Profiling</a>
+            <a href="profile.html" class="nav-link">Profil</a>
+            <a href="ai-features.html" class="nav-link">Fitur AI</a>
+        </div>
+    </nav>
+    <!-- CONTAINER UTAMA -->
+    <div class="page-container">
+    <div class="form-layout">
+            <!-- PANEL KIRI (visual AI) -->
+            <aside class="form-visual">
+
+     <!-- AVATAR AI -->
+    <div class="ai-avatar-wrapper">
+    <div class="ai-ring"></div>
+    <div class="ai-ring ai-ring-2"></div>
+    <!-- GAMBAR -->
+                    <img src="https://picsum.photos/seed/aiface2024/500/500.jpg"
+                         alt="AI Visualization"
+                         class="ai-avatar">
+
+                    <!-- OVERLAY -->
+                    <div class="ai-overlay"></div>
+                </div>
+
+                <!-- CARD INFO -->
+                <div class="float-card float-card-1">
+                    <span class="float-card-value">98%</span>
+                    <span class="float-card-label">Akurasi</span>
+                </div>
+
+                <div class="float-card float-card-2">
+                    <span class="float-card-value">2.4M</span>
+                    <span class="float-card-label">Data Points</span>
+                </div>
+
+                <div class="float-card float-card-3">
+                    <span class="float-card-value">24/7</span>
+                    <span class="float-card-label">Uptime</span>
+                </div>
+
+                <!-- DESKRIPSI -->
+                <p class="ai-tagline">
+                    Sistem profiling berbasis kecerdasan buatan untuk memahami
+                    preferensi dan kebutuhan pengguna secara mendalam.
+                </p>
+            </aside>
+
+            <!-- PANEL KANAN (FORM) -->
+            <main class="form-panel">
+
+                <!-- JUDUL -->
+                <h2 class="glitch" data-text="AI Profiling System">
+                    AI Profiling System
+                </h2>
+
+                <!-- SUBTITLE -->
+                <p class="form-subtitle">
+                    Lengkapi data Anda untuk mengaktifkan profil AI personal
+                </p>
+
+                <!-- FORM UTAMA -->
+                <form action="profile.html" method="POST" target="_blank" autocomplete="on" id="aiForm"novalidate>
+
+                    <!-- BAGIAN 1: IDENTITAS -->
+                    <div class="form-section">
+
+                        <div class="section-header">
+                            <span class="section-number">01</span>
+                            <h3>Identitas</h3>
+                        </div>
+
+                        <!-- INPUT TEXT: untuk nama -->
+                        <div class="field-group">
+                            <label for="nama">Nama Lengkap</label>
+                            <input type="text"id="nama" name="nama" placeholder="Masukkan nama" required minlength="3" maxlength="20"></div>
+
+                        <!-- INPUT EMAIL: untuk email -->
+                        <div class="field-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" placeholder="Masukkan email" required></div>
+
+                        <!-- INPUT PASSWORD: untuk password -->
+                        <div class="field-group">
+                            <label for="password">Password</label>
+                            <input type="password" id="password" name="password" required minlength="6"></div>
+                    </div>
+
+                    <!-- BAGIAN 2: DETAIL -->
+                    <!-- ===================== -->
+                    <div class="form-section">
+
+                        <div class="section-header">
+                            <span class="section-number">02</span>
+                            <h3>Detail Pribadi</h3>
+                        </div>
+
+                        <!-- ROW -->
+                        <div class="field-row">
+
+                            <!-- INPUT DATE: tanggal lahir -->
+                            <div class="field-group">
+                                <label for="tanggal">Tanggal Lahir</label>
+                                <input type="date" id="tanggal" name="tanggal">
+                            </div>
+
+                            <!-- INPUT NUMBER: umur -->
+                            <div class="field-group">
+                                <label for="umur">Umur</label>
+                                <input type="number" id="umur" name="umur" min="10" max="100">
+                            </div>
+                        </div>
+
+                        <!-- INPUT DATETIME -->
+                        <div class="field-group">
+                            <label for="jadwal">Jadwal Aktivitas</label>
+                            <input type="datetime-local" id="jadwal" name="jadwal">
+                        </div>
+                        <div class="field-row">
+
+                            <!-- INPUT TIME -->
+                            <div class="field-group">
+                                <label for="waktu">Waktu Aktif</label>
+                                <input type="time" id="waktu" name="waktu">
+                            </div>
+
+                            <!-- INPUT TEL -->
+                            <div class="field-group">
+                                <label for="telp">No Telepon</label>
+                                <input type="tel" id="telp" name="telp" placeholder="08xxxxxxxx">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- BAGIAN 3: AI -->
+                    <!-- ===================== -->
+                    <div class="form-section">
+
+                        <div class="section-header">
+                            <span class="section-number">03</span>
+                            <h3>Konfigurasi AI</h3>
+                        </div>
+
+                        <!-- RADIO: pilih satu -->
+                        <div class="field-group">
+                            <label>Mode AI</label>
+
+                            <div class="radio-group">
+                                <input type="radio" id="mode1" name="mode" value="cerdas">
+                                <label for="mode1">Cerdas</label>
+
+                                <input type="radio" id="mode2" name="mode" value="kreatif">
+                                <label for="mode2">Kreatif</label>
+
+                                <input type="radio" id="mode3" name="mode" value="analitik">
+                                <label for="mode3">Analitik</label>
+
+                                <input type="radio" id="mode4" name="mode" value="otomatis">
+                                <label for="mode4">Otomatis</label>
+                            </div>
+                        </div>
+
+                        <!-- CHECKBOX: bisa pilih banyak -->
+                        <div class="field-group">
+                            <label>Fitur AI</label>
+
+                            <div class="checkbox-group">
+                                <input type="checkbox" id="fitur1" name="fitur" value="chat">
+                                <label for="fitur1">Chat AI</label>
+
+                                <input type="checkbox" id="fitur2" name="fitur" value="design">
+                                <label for="fitur2">Design AI</label>
+
+                                <input type="checkbox" id="fitur3" name="fitur" value="coding">
+                                <label for="fitur3">Coding AI</label>
+
+                                <input type="checkbox" id="fitur4" name="fitur" value="voice">
+                                <label for="fitur4">Voice AI</label>
+                            </div>
+                        </div>
+
+                        <!-- SELECT: dropdown -->
+                        <div class="field-group">
+                            <label for="bidang">Bidang AI</label>
+
+                            <select id="bidang" name="bidang">
+                                <!-- KELOMPOK -->
+                                <optgroup label="Teknologi">
+                                    <option>Machine Learning</option>
+                                    <option>Artificial Intelligence</option>
+                                    <option>Data Science</option>
+                                </optgroup>
+
+                                <optgroup label="Desain">
+                                    <option>UI/UX</option>
+                                    <option>Grafis</option>
+                                    <option>Animasi</option>
+                                </optgroup>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- BAGIAN 4 -->
+                    <!-- ===================== -->
+                    <div class="form-section">
+
+                        <div class="section-header">
+                            <span class="section-number">04</span>
+                            <h3>Lampiran & Catatan</h3>
+                        </div>
+
+                        <!-- INPUT FILE -->
+                        <div class="field-group">
+                            <label for="file">Upload File</label>
+
+                            <div class="file-upload-wrapper">
+                                <input type="file" id="file" name="file" multiple>
+                                <span class="file-label">Seret file atau klik untuk memilih</span>
+                            </div>
+                        </div>
+
+                        <!-- TEXTAREA: input teks panjang -->
+                        <div class="field-group">
+                            <label for="pesan">Tujuan Menggunakan AI</label>
+
+                            <textarea id="pesan" name="pesan" placeholder="Tulis di sini..." required></textarea>
+                        </div>
+                        <div class="field-row">
+
+                            <!-- READONLY: hanya bisa dilihat -->
+                            <div class="field-group">
+                                <label for="readonly">ID Sistem</label>
+                                <input type="text" id="readonly" value="AI-001" readonly>
+                            </div>
+
+                            <!-- DISABLED: tidak bisa diubah -->
+                            <div class="field-group">
+                                <label>Status</label>
+                                <input type="text" value="Aktif" disabled>
+                            </div>
+                        </div>
+
+                        <!-- HIDDEN: data tersembunyi -->
+                        <input type="hidden" name="kode" value="12345">
+                    </div>
+
+                    <!-- BUTTON SUBMIT -->
+                    <button type="submit" class="btn btn-primary">
+                        Aktifkan AI
+                    </button>
+
+                    <!-- BUTTON RESET -->
+                    <button type="reset" class="btn btn-secondary">
+                        Reset
+                    </button>
+                </form>
+
+                <!-- LOADING AI -->
+                <div class="loading-ai" id="loadingAi">
+                    <p class="typing" id="typingText"></p>
+                    <p class="dots" id="dotsText">Memproses</p>
+                </div>
+
+            </main>
+        </div>
+    </div>
+
+    <!-- TOAST (notifikasi popup) -->
+    <div class="toast-container" id="toastContainer"></div>
+ 
+    <footer class="footer">
+      <p>&copy; <span id="year"></span> AI Profilling System</p>
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
